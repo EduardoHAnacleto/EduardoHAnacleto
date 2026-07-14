@@ -8,7 +8,7 @@
 
 I enjoy building scalable, maintainable software using modern development practices and AI-assisted engineering workflows. My experience includes developing full-stack web applications with .NET, Python, Vue.js, TypeScript and Node.js, while applying technologies such as Docker, Git, REST APIs and SQL databases.
 
-Over the last year I have focused on improving software quality through modern engineering practices including **Spec-Driven Development**, **Test-Driven Development (TDD)** and **AI-assisted software engineering** using tools such as Claude Code.
+Over the last year I have focused on improving software quality through modern engineering practices including **Spec-Driven Development**, **Test-Driven Development (TDD)** and **AI-assisted software engineering**.
 
 ---
 
