@@ -108,7 +108,7 @@ Highlights:
 # 📫 Let's Connect
 
 📧 Email  
-**eduardohanacleto@gmail.com**
+**eduardo.hanacleto@gmail.com**
 
 💼 LinkedIn  
 https://linkedin.com/in/eduardohipolitoanacleto
