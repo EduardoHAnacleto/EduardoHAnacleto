@@ -2,8 +2,6 @@
 
 **Full-Stack Software Developer** based in Auckland, New Zealand 🇳🇿
 
-🤖 AI-Assisted Software Engineering
-
 🛠 .NET • Python • Vue • TypeScript • Docker • Node.js
 
 I enjoy building scalable, maintainable software using modern development practices and AI-assisted engineering workflows. My experience includes developing full-stack web applications with .NET, Python, Vue.js, TypeScript and Node.js, while applying technologies such as Docker, Git, REST APIs and SQL databases.
